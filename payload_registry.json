@@ -1,0 +1,153 @@
+{
+  "store_name": "ps5 payloads",
+  "schema_version": 6,
+  "comment": "Your sources. Empty on purpose: build yours with web/builder.html, or load examples/example-full.json there to start from a full list.",
+  "payloads": {
+    "elnino-autoloader": {
+      "variants": {
+        "default": {
+          "display_name": "elnino-autoloader",
+          "source_repo": "https://github.com/eymenhuda/elnino-autoloader",
+          "author": "eymenhuda",
+          "author_url": "https://github.com/eymenhuda",
+          "backup_url": null,
+          "category": "Unknown",
+          "channel": "stable",
+          "fw_min": null,
+          "fw_max": null,
+          "port": null,
+          "protected_fallback": false,
+          "note": "Offline ElNino WebKit autoloader installer for PS5 14.00-14.42"
+        }
+      }
+    },
+    "kraken-mount": {
+      "variants": {
+        "default": {
+          "display_name": "kraken-mount",
+          "source_repo": "https://github.com/quer3q/kraken-mount",
+          "author": "quer3q",
+          "author_url": "https://github.com/quer3q",
+          "backup_url": null,
+          "category": "Unknown",
+          "channel": "stable",
+          "fw_min": null,
+          "fw_max": null,
+          "port": null,
+          "protected_fallback": false,
+          "note": "Minimalist PS5/PS4 game mounter and Library manager"
+        }
+      }
+    },
+    "kstuff-ng-14-xx": {
+      "variants": {
+        "default": {
+          "display_name": "kstuff-ng-14.xx",
+          "source_repo": "https://github.com/Fenix46/kstuff-ng-14.xx",
+          "author": "Fenix46",
+          "author_url": "https://github.com/Fenix46",
+          "backup_url": null,
+          "category": "Unknown",
+          "channel": "stable",
+          "fw_min": null,
+          "fw_max": null,
+          "port": null,
+          "protected_fallback": false,
+          "note": "PS5 14.xx kstuff-ng (history from mja00/kstuff-ng feat/14.00-no-tf)"
+        }
+      }
+    },
+    "kstuff-ng-p2k": {
+      "variants": {
+        "default": {
+          "display_name": "kstuff-ng-p2k",
+          "source_repo": "https://github.com/Pharaoh2k/kstuff-ng-p2k",
+          "author": "Pharaoh2k",
+          "author_url": "https://github.com/Pharaoh2k",
+          "backup_url": null,
+          "category": "Unknown",
+          "channel": "stable",
+          "fw_min": null,
+          "fw_max": null,
+          "port": null,
+          "protected_fallback": false,
+          "note": ""
+        }
+      }
+    },
+    "nexHEN": {
+      "variants": {
+        "default": {
+          "display_name": "nexHEN",
+          "source_repo": "https://github.com/ItsJokerZz/nexHEN",
+          "author": "ItsJokerZz",
+          "author_url": "https://github.com/ItsJokerZz",
+          "backup_url": null,
+          "category": "Unknown",
+          "channel": "stable",
+          "fw_min": null,
+          "fw_max": null,
+          "port": null,
+          "protected_fallback": false,
+          "note": "A homebrew enabler for PS4 and PS5 with various features built from the ground up thanks to open source projects.",
+          "asset_pattern": "nexHEN-PS5.elf"
+        }
+      }
+    },
+    "ProsperoDrop": {
+      "variants": {
+        "default": {
+          "display_name": "ProsperoDrop",
+          "source_repo": "https://github.com/G8Faelz/ProsperoDrop",
+          "author": "G8Faelz",
+          "author_url": "https://github.com/G8Faelz",
+          "backup_url": null,
+          "category": "Unknown",
+          "channel": "stable",
+          "fw_min": null,
+          "fw_max": null,
+          "port": null,
+          "protected_fallback": false,
+          "note": "ProsperoDrop PS5 v2.2.8 — 4 Debrid Bridges (TorBox, RD, AD, Premiumize), FW 1.00–14.42, Editable Torrent Trackers, Stremio Filter, Synced 2000px HD Themes & Cloudflare D1 Health | t.me/ProsperoDrop"
+        }
+      }
+    },
+    "ps5-patchdl": {
+      "variants": {
+        "default": {
+          "display_name": "ps5-patchdl",
+          "source_repo": "https://github.com/knutwurst/ps5-patchdl",
+          "author": "knutwurst",
+          "author_url": "https://github.com/knutwurst",
+          "backup_url": null,
+          "category": "Unknown",
+          "channel": "stable",
+          "fw_min": null,
+          "fw_max": null,
+          "port": null,
+          "protected_fallback": false,
+          "note": "Official updates for your PS5 and PS4 games, from any browser. PatchDL runs on the PS5, finds the newest update for every installed game, downloads it with parallel connections and resume, and installs it on the console. Web UI for phone, laptop and TV, plus a home-screen tile. Runs on firmware 1.00 to 13.60."
+        }
+      }
+    },
+    "RecompStore": {
+      "variants": {
+        "default": {
+          "display_name": "RecompStore",
+          "source_repo": "https://github.com/elripalda/RecompStore",
+          "author": "elripalda",
+          "author_url": "https://github.com/elripalda",
+          "backup_url": null,
+          "category": "Unknown",
+          "channel": "stable",
+          "fw_min": null,
+          "fw_max": null,
+          "port": null,
+          "protected_fallback": false,
+          "note": "RecompStore: the free homebrew app store for jailbroken PS5. Installs and updates recompiled game ports, emulators, apps and tools from the console. Bring your own disc."
+        }
+      }
+    }
+  },
+  "powered_by": "Powered By Z3nT13's PLUZ5"
+}
