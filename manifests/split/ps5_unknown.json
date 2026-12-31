@@ -35,11 +35,11 @@
     },
     {
       "name": "elnino-autoloader",
-      "filename": "elnino-autoloader_velnino-v1.0.7.elf",
-      "url": "https://github.com/eymenhuda/elnino-autoloader/releases/download/elnino-v1.0.7/eymenhuda-elninoautoloader.elf",
+      "filename": "elnino-autoloader_velnino-v1.0.8.elf",
+      "url": "https://github.com/eymenhuda/elnino-autoloader/releases/download/elnino-v1.0.8/eymenhuda-elninoautoloader.elf",
       "backup_url": null,
       "description": "Offline ElNino WebKit autoloader installer for PS5 14.00-14.42",
-      "version": "elnino-v1.0.7",
+      "version": "elnino-v1.0.8",
       "fw_min": null,
       "fw_max": null,
       "platform": "ps5",
@@ -47,7 +47,7 @@
       "category": "Unknown",
       "author": "eymenhuda",
       "author_url": "https://github.com/eymenhuda",
-      "checksum": "43b17b3bb177713469310ce7c7891b03273a78bf4c33eb5971d2440b1b028e81"
+      "checksum": "040af33f27016ddb3806b93dc70aaa7d64ff3d4b1d8e77122a06902c3e5ff157"
     },
     {
       "name": "kraken-mount",
@@ -115,11 +115,11 @@
     },
     {
       "name": "ps5-patchdl",
-      "filename": "ps5-patchdl_v0.3.20.elf",
-      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.20/patchdl_0.3.20.elf",
+      "filename": "ps5-patchdl_v0.3.21.elf",
+      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.21/patchdl_0.3.21.elf",
       "backup_url": null,
       "description": "Official updates for your PS5 and PS4 games, from any browser. PatchDL runs on the PS5, finds the newest update for every installed game, downloads it with parallel connections and resume, and installs it on the console. Web UI for phone, laptop and TV, plus a home-screen tile. Runs on firmware 1.00 to 13.60.",
-      "version": "0.3.20",
+      "version": "0.3.21",
       "fw_min": null,
       "fw_max": null,
       "platform": "ps5",
@@ -127,7 +127,7 @@
       "category": "Unknown",
       "author": "knutwurst",
       "author_url": "https://github.com/knutwurst",
-      "checksum": "8489503dbc0f66b966c6083bcec1803e66071834101c80d895334605ddb30cae"
+      "checksum": "8a1d995a10119e8832abff99a115b5024a0dda89e3d907e0eee9fae5e8513c97"
     }
   ]
 }
