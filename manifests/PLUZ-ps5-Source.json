@@ -99,11 +99,11 @@
     },
     {
       "name": "nexHEN",
-      "filename": "nexHEN_v1.50.elf",
-      "url": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.50/nexHEN-PS5.elf",
+      "filename": "nexHEN_v2.00.elf",
+      "url": "https://github.com/ItsJokerZz/nexHEN/releases/download/v2.00/nexHEN-PS5.elf",
       "backup_url": null,
       "description": "A homebrew enabler for PS4 and PS5 with various features built from the ground up thanks to open source projects.",
-      "version": "1.50",
+      "version": "2.00",
       "fw_min": null,
       "fw_max": null,
       "platform": "ps5",
@@ -111,7 +111,7 @@
       "category": "Unknown",
       "author": "ItsJokerZz",
       "author_url": "https://github.com/ItsJokerZz",
-      "checksum": "90696a2dbda2ba57f0bdc970d88da053cec2b0da5e3f30972ebf9c6ad87caf04"
+      "checksum": "68c074a08ac87c850c8e875e790798c7efc0d2e5a5e39e26e298f558e4e0aa8e"
     },
     {
       "name": "ps5-patchdl",
