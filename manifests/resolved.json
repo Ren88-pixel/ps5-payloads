@@ -1,11 +1,11 @@
 {
   "ProsperoDrop/default": {
-    "filename": "ProsperoDrop_v2.2.8.elf",
-    "version": "2.2.8",
-    "tag": "v2.2.8",
-    "url": "https://github.com/G8Faelz/ProsperoDrop/releases/download/v2.2.8/ProsperoDrop-PS5-v2.2.8.elf",
-    "size": 18350128,
-    "sha256": "2a396c5af9cadc5e745ef316e07c6163b0d13f7bcbf32b68427579e99e3bbe4b"
+    "filename": "ProsperoDrop_v2.2.9.elf",
+    "version": "2.2.9",
+    "tag": "v2.2.9",
+    "url": "https://github.com/G8Faelz/ProsperoDrop/releases/download/v2.2.9/ProsperoDrop-PS5-v2.2.9.elf",
+    "size": 20523504,
+    "sha256": "93590be8c7520b6f266b27f4cdbed10ee14fc9bc607469dee0481246831e255b"
   },
   "RecompStore/default": {
     "filename": "RecompStore_v4.0.3.elf",
